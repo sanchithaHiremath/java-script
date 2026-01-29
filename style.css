@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+button {
+    padding: 6px 12px;
+    margin: 5px;
+}
+
+.error {
+    color: rgb(81, 36, 36);
+}
+
+.success {
+    color: green;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}

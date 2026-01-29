@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Interactive Portfolio Website</h1>
+
+<button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+<hr>
+
+<!-- Show / Hide Content -->
+<h2>Show / Hide Section</h2>
+<button onclick="toggleContent()">Show / Hide Text</button>
+<p id="toggleText">This content is shown and hidden using JavaScript.</p>
+
+<hr>
+
+
+
+<!-- To-Do List -->
+<h2>To-Do List</h2>
+<input type="text" id="taskInput" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+<ul id="taskList"></ul>
+
+<hr>
+
+<!-- Contact Form -->
+<h2>Contact Form</h2>
+<form onsubmit="return validateForm(event)">
+    <input type="text" id="email" placeholder="Enter email"><br><br>
+    <textarea id="message" placeholder="Enter message"></textarea><br><br>
+    <button type="submit">Send</button>
+</form>
+
+<p id="error" class="error"></p>
+<p id="success" class="success"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
